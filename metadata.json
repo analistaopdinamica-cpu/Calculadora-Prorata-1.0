@@ -1,0 +1,5 @@
+{
+  "name": "Calculadora Pro Rata de Manutenção",
+  "description": "Aplicativo para cálculo proporcional de custos de manutenção de veículos entre locadora e locatário com geração de PDF.",
+  "requestFramePermissions": []
+}
